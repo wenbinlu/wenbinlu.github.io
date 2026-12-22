@@ -6,6 +6,7 @@ highlight_slugs:
   - little-red-dots
   - lfbots
   - chaotic-tides
+  - hills-captured-stars
   - fast-x-ray-transients
   - ultra-long-period-pulsars
 ---
